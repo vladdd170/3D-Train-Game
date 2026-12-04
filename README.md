@@ -1,6 +1,3 @@
-# 3D-Train-Repair-Game
-Built using OpenGL and C++ from scratch
-
 # Train Repair Game — 3D OpenGL
 
 A real-time 3D game in C++/OpenGL: an autonomous train runs a rail circuit across a
